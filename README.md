@@ -36,7 +36,7 @@ Each week folder follows [templates/week-template.md](templates/week-template.md
 | [process-simulator](https://github.com/Adam-Xsi/process-simulator) | Model of semiconductor etching and deposition; source of data for several weeks and the base of the week 12 final project | live |
 | [GS-Agents](https://github.com/Adam-Xsi/GS-Agents) | An agent built around an existing language model that plans steps and uses tools | first version |
 | [physics-playground](https://github.com/Adam-Xsi/physics-playground) | Physics simulations with numerical methods, checked against analytical solutions | first version |
-| [si-forecast-lab](https://github.com/Adam-Xsi/si-forecast-lab) | Charts of AI progress forecasts and the law of accelerating returns, with sources | first version |
+| [si-forecast-lab](https://github.com/Adam-Xsi/si-forecast-lab) | Charts of progress forecasts and the law of accelerating returns, with sources | first version |
 | [attention-lab](https://github.com/Adam-Xsi/attention-lab) | A small GPT trained from scratch, with a [browser demo](https://adam-xsi.github.io/attention-lab/) of every attention head | first version |
 
 The small GPT for weeks 6-7 is built in [attention-lab](https://github.com/Adam-Xsi/attention-lab). Notes for those weeks stay in this repository.
