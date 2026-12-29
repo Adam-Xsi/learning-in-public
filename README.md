@@ -63,6 +63,8 @@ learning-in-public/
 
 ## How to run
 
+The pinned dependencies in `requirements.txt` need Python 3.12 or newer.
+
 ```bash
 git clone https://github.com/Adam-Xsi/learning-in-public.git
 cd learning-in-public
