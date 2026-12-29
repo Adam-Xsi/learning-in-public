@@ -4,6 +4,6 @@ Dates: February 15 - 21, 2027
 Topic: Building a small GPT
 Status: planned
 
-The small GPT built this week stays in this folder; it is not a separate repository.
+Code: [attention-lab](https://github.com/Adam-Xsi/attention-lab), a small GPT trained from scratch, with a [live demo](https://adam-xsi.github.io/attention-lab/). This folder holds the notes.
 
 Notes and code for this week will be added here, following [the weekly template](../templates/week-template.md).
